@@ -4,7 +4,7 @@ from app.models import User
 
 # Aplicação Flask
 
-app = create_app()
+app = create_app(dev=True)
 
 if __name__ == '__main__':
     # criar banco de dados quando rodar
